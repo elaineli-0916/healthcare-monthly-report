@@ -1,0 +1,18 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- 本地工作记忆（不共享，含 agent 的 memory，绝不进 Git）----
+.workbuddy/
+
+# ---- 本地运行数据（采集侧 runtime，绝不进 Git；此处仅作安全网）----
+intelligence/
+data/
+reports/
+*.sqlite3

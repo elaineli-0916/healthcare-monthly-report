@@ -1,0 +1,34 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT09999999",
+          "briefTitle": "A Phase 1 Study of Example-101"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "studyFirstPostDateStruct": {"date": "2026-08-12", "type": "ACTUAL"}
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {"name": "Example Biotech", "class": "INDUSTRY"}
+        },
+        "conditionsModule": {
+          "conditions": ["Solid Tumor"]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": ["PHASE1"],
+          "enrollmentInfo": {"count": 48, "type": "ESTIMATED"}
+        },
+        "armsInterventionsModule": {
+          "interventions": [{"type": "DRUG", "name": "Example-101"}]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [{"measure": "Dose-limiting toxicities"}]
+        }
+      },
+      "hasResults": false
+    }
+  ]
+}

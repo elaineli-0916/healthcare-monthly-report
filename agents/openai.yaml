@@ -1,0 +1,4 @@
+interface:
+  display_name: "医疗健康行业月报"
+  short_description: "整合监控与Excel数据，生成可编辑、可手动续页并可多格式导出的医疗月报"
+  default_prompt: "使用 $healthcare-monthly-report 根据监控数据和标准化 Excel 补充包生成本月医疗健康行业月报，并输出支持临时编辑、逐页手动续页及 Markdown、Word、PDF 导出的自包含 HTML。"

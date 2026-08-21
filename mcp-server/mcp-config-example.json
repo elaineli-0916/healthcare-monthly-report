@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "healthcare-intelligence": {
+      "command": "/path/to/python-with-fastmcp",
+      "args": [
+        "/path/to/healthcare-monthly-report/mcp-server/server.py"
+      ],
+      "env": {
+        "HCI_DB_PATH": "/path/to/monitor-runtime/intelligence/healthcare_intelligence.sqlite3",
+        "HCI_DATA_DIR": "/path/to/monitor-runtime/data"
+      }
+    }
+  }
+}

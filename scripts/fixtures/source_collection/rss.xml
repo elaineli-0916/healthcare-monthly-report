@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>EMA new human medicines</title>
+    <item>
+      <title>Example medicine - new medicine candidate</title>
+      <link>https://www.ema.europa.eu/en/medicines/human/example</link>
+      <pubDate>Tue, 18 Aug 2026 10:00:00 GMT</pubDate>
+      <description>Official EMA feed candidate requiring human review.</description>
+    </item>
+    <item>
+      <title>Outside report month</title>
+      <link>https://www.ema.europa.eu/en/medicines/human/outside</link>
+      <pubDate>Tue, 01 Sep 2026 10:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
